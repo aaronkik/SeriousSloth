@@ -37,18 +37,18 @@
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.13",
     "@types/newrelic": "9.14.8",
-    "@types/node": "26.6.6",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "jsdom": "31.0.0",
-    "msw": "3.0.5",
-    "oxlint": "1.93.0",
-    "postcss": "8.5.32",
+    "jsdom": "31.0.1",
+    "msw": "3.0.8",
+    "oxlint": "1.95.0",
+    "postcss": "8.5.33",
     "tailwindcss": "4.3.5",
     "tsrs": "7.1.0-beta.tsrs5",
     "typescript": "7.0.2",
     "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": "26.x"
