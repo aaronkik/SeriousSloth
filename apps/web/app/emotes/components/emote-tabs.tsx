@@ -26,13 +26,6 @@ const EmoteTabs = ({ activeEmotes, addedEmotes, removedEmotes }: Props) => {
     content: ReactNode;
   }> = [
     {
-      id: 'active',
-      label: 'Active',
-      count: activeEmotes.length,
-      emptyMessage: 'No active emotes',
-      content: <EmoteGrid emotes={activeEmotes} />,
-    },
-    {
       id: 'added',
       label: 'Added',
       count: countEmotes(addedEmotes),
@@ -45,6 +38,13 @@ const EmoteTabs = ({ activeEmotes, addedEmotes, removedEmotes }: Props) => {
       count: countEmotes(removedEmotes),
       emptyMessage: 'No removed emotes',
       content: <EmoteDateGroups emotes={removedEmotes} />,
+    },
+    {
+      id: 'active',
+      label: 'Active',
+      count: activeEmotes.length,
+      emptyMessage: 'No active emotes',
+      content: <EmoteGrid emotes={activeEmotes} />,
     },
   ];
 
