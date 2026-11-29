@@ -16,7 +16,7 @@ type Props = {
 };
 
 const EmoteTabs = ({ activeEmotes, addedEmotes, removedEmotes }: Props) => {
-  const [tab, setTab] = useState<Tab>('active');
+  const [tab, setTab] = useState<Tab>('added');
 
   const tabs: Array<{
     id: Tab;
