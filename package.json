@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "husky": "9.1.7",
-    "oxfmt": "0.78.0"
+    "oxfmt": "0.80.0"
   },
   "engines": {
     "node": "26.x"
