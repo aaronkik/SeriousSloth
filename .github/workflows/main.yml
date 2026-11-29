@@ -30,7 +30,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Setup mise
-        uses: jdx/mise-action@v5.2.8
+        uses: jdx/mise-action@v5.3.0
         with:
           cache: false
       - name: Install dependencies
