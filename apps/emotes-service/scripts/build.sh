@@ -11,7 +11,8 @@ for handler in "$HANDLERS_DIR"/*/; do
   name=$(basename "$handler")
   echo "Building $name..."
   mkdir -p "$DIST_DIR/$name"
+  # Unchanged handlers must build identical binaries, or every commit redeploys every Lambda.
   GOOS=linux GOARCH=arm64 CGO_ENABLED=0 \
-    go build -tags lambda.norpc -ldflags="-s -w" \
+    go build -tags lambda.norpc -buildvcs=false -trimpath -ldflags="-s -w" \
     -o "$DIST_DIR/$name/bootstrap" "./$handler"
 done
