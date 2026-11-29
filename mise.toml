@@ -1,11 +1,11 @@
 [tools]
 "aqua:go-task/task" = "3.54.0"
-bun = "1.4.4"
+bun = "1.4.5"
 go = "1.27.4"
 node = "26.13.1"
 "npm:@typespec/compiler" = "1.18.0"
-pulumi = "3.276.0"
-turbo = "2.11.11"
+pulumi = "3.278.0"
+turbo = "2.11.13"
 
 [settings]
 lockfile = true
